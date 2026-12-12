@@ -6,7 +6,7 @@ C library.
 
 ```toml
 [dependencies]
-openkal-llvm-runtime = "0.21.0"
+openkal-llvm-runtime = "0.22.0"
 ```
 
 > **Engine floor (mcpp 2026.11.2.1):** 0.17.0 is built over openkal-musl 0.26.0,
@@ -383,6 +383,15 @@ locally above the family's i386 branches: a C++23 program with `import std`, an
 exception, four `std::jthread`s, `std::format` of sixty-four bit values and a
 file stream ran, and the openkal conformance suite held every observation it
 made (407, none did not, the five not observed being x86_64's five).
+
+## OpenKal 0.27 dependency group
+
+Runtime 0.22.0 is built over openkal-musl `^0.31.0` and the OpenKal 0.27
+implementations beneath it (Linux 0.28, macOS 0.25, Windows 0.24, FreeBSD 0.3,
+UEFI 0.14, DOS 0.4, OpenSBI 0.11). OpenKal 0.27 converged its surface (one
+release, one enquiry of properties, `openkal.conn`); this package names none of
+the replaced operations, so the C++ runtime surface and the allocator selection
+are unchanged.
 
 ## OpenKal 0.26 dependency group
 

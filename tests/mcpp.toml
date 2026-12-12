@@ -12,6 +12,8 @@ openkal-llvm-runtime = { path = ".." }
 
 [dev-dependencies]
 mcpplibs.mtest = "0.5.2"
+# mtest reaches mcpplibs.os, whose converged line (openkal 0.27) is used until it is released.
+mcpplibs.os = { git = "https://github.com/mcpplibs/os.git", branch = "eco/converge" }
 
 [test]
 discover = ["*.cpp"]
